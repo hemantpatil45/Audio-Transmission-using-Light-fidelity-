@@ -42,7 +42,7 @@ This project demonstrates a simple analog **Li-Fi (Light Fidelity)** system usin
 - Try stereo audio
 - Replace solar panel with photodiode + transimpedance amp for higher bandwidth
 - Add envelope detector for digital data transfer
-- Implement the idea in real world scenarios
+- Implement the idea in real world scenarios.
 
 ## 📬 Contact
 Hemant Maruti Patil
