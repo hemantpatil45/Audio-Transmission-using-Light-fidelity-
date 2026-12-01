@@ -39,6 +39,7 @@ This project demonstrates a simple analog **Li-Fi (Light Fidelity)** system usin
 
 
 ## 🔄 Future Ideas
+- Use light as the secured data trasnfering device 
 - Try stereo audio
 - Replace solar panel with photodiode + transimpedance amp for higher bandwidth
 - Add envelope detector for digital data transfer
